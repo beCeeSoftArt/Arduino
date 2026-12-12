@@ -13,5 +13,4 @@
 .vs/ProjectSettings.json
 .vs/slnx.sqlite
 .vs/VSWorkspaceState.json
-Projects/PositionLocator_SD_00/.vs/PositionLocator_SD_00/CopilotIndices/17.14.1231.31060/CodeChunks.db
-Projects/PositionLocator_SD_00/.vs/PositionLocator_SD_00/CopilotIndices/17.14.1231.31060/SemanticSymbols.db
+/Projects/**/release
