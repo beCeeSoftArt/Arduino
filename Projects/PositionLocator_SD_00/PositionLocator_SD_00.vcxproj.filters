@@ -15,11 +15,11 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <None Include="PositionLocator_SD_00.ino" />
-  </ItemGroup>
-  <ItemGroup>
     <ClInclude Include="__vm\.PositionLocator_SD_00.vsarduino.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="PositionLocator_SD_00.ino" />
   </ItemGroup>
 </Project>
