@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12503.80
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ESP32_WEBSERVER_CAM_PSRAM_00", "ESP32_WEBSERVER_CAM_PSRAM_00\ESP32_WEBSERVER_CAM_PSRAM_00.vcxproj", "{B67F7D66-06EE-831E-C5A4-F2644CF2F29C}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ESP32", "Libraries\ESP32\ESP32.vcxitems", "{FD1EBE5F-6C35-49C5-85B1-64F23303658A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "WiFi", "Libraries\WiFi\WiFi.vcxitems", "{FB3715EB-2C7C-4275-AA23-B7CDA9D6869E}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ESP32Ping", "Libraries\ESP32Ping\ESP32Ping.vcxitems", "{70FAF59D-2F11-46CC-84E4-A0C69AD4A0AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM = Debug|ARM
+		Debug|ARM64 = Debug|ARM64
+		Release|ARM = Release|ARM
+		Release|ARM64 = Release|ARM64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B67F7D66-06EE-831E-C5A4-F2644CF2F29C}.Debug|ARM.ActiveCfg = Debug|ARM
+		{B67F7D66-06EE-831E-C5A4-F2644CF2F29C}.Debug|ARM.Build.0 = Debug|ARM
+		{B67F7D66-06EE-831E-C5A4-F2644CF2F29C}.Debug|ARM.Deploy.0 = Debug|ARM
+		{B67F7D66-06EE-831E-C5A4-F2644CF2F29C}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{B67F7D66-06EE-831E-C5A4-F2644CF2F29C}.Debug|ARM64.Build.0 = Debug|ARM64
+		{B67F7D66-06EE-831E-C5A4-F2644CF2F29C}.Debug|ARM64.Deploy.0 = Debug|ARM64
+		{B67F7D66-06EE-831E-C5A4-F2644CF2F29C}.Release|ARM.ActiveCfg = Release|ARM
+		{B67F7D66-06EE-831E-C5A4-F2644CF2F29C}.Release|ARM.Build.0 = Release|ARM
+		{B67F7D66-06EE-831E-C5A4-F2644CF2F29C}.Release|ARM.Deploy.0 = Release|ARM
+		{B67F7D66-06EE-831E-C5A4-F2644CF2F29C}.Release|ARM64.ActiveCfg = Release|ARM64
+		{B67F7D66-06EE-831E-C5A4-F2644CF2F29C}.Release|ARM64.Build.0 = Release|ARM64
+		{B67F7D66-06EE-831E-C5A4-F2644CF2F29C}.Release|ARM64.Deploy.0 = Release|ARM64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BC1A9F50-714A-499B-8D18-76C8D145F2DA}
+	EndGlobalSection
+	GlobalSection(SharedMSBuildProjectFiles) = preSolution
+		Libraries\ESP32Ping\ESP32Ping.vcxitems*{70faf59d-2f11-46cc-84e4-a0c69ad4a0aa}*SharedItemsImports = 9
+		Libraries\ESP32Ping\ESP32Ping.vcxitems*{b67f7d66-06ee-831e-c5a4-f2644cf2f29c}*SharedItemsImports = 4
+		Libraries\ESP32\ESP32.vcxitems*{b67f7d66-06ee-831e-c5a4-f2644cf2f29c}*SharedItemsImports = 4
+		Libraries\WiFi\WiFi.vcxitems*{b67f7d66-06ee-831e-c5a4-f2644cf2f29c}*SharedItemsImports = 4
+		Libraries\WiFi\WiFi.vcxitems*{fb3715eb-2c7c-4275-aa23-b7cda9d6869e}*SharedItemsImports = 9
+		Libraries\ESP32\ESP32.vcxitems*{fd1ebe5f-6c35-49c5-85b1-64f23303658a}*SharedItemsImports = 9
+	EndGlobalSection
+EndGlobal

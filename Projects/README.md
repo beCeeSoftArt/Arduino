@@ -1,24 +1,44 @@
 # Projects
 
-Most of the sensor projects writing NMEA like sentences protocoll to SerialPort.
-This is much easier and clearer to use a simple protocol instead each other crap.
+Most of these sensor/actuator projects communicates over a "NMEA like sentences protocoll" 
+directly over Serial on computer USB or wireless over a AIMB sensor communication controller in bcplanet.AIMB network.
 
-Like this:
+The current used definition of the protocol you will find in this repository here: [AIMB_Sensor_Protocol definition · GitHub](https://github.com/beCeeSoftArt/AIMB_Sensor_Protocol)
 
-$BCGAS,20,72,41650,65356,424.48016,ppm*1C
+# Microcontrollers
+The projects using different microcontrollers, depending on the intended application:
+- Arduino Nano
+	- Mostly as sub devices up to 3 clients with ESP32 communication controller. 
+- Arduino ESP32 Nano
+	- Mostly used as communication controller for collectiong and redirecting NMEA like sentences.
+- ESP8266
+	- Mostly used as web client to send data from connected sensors to a web server via HTTP
+- ESP32 S3 (with PSRAM)
+	- Mostly used as camera host
+- ESP32 Wrover (no PSRAM)
+	- Mostly used as camera host
+- ESP32 Wrover Kit (with PSRAM)
+	- Mostly used as communication controller for collectiong and redirecting NMEA like sentences 
 
-$BCGAS,21,23,137093,215122,404.53778,ppm*13
+# ESP32 Konfigurations
 
-$BCFREERAM,0,970,Byte*43
+**DollaTek ESP32 Camera OV2640 v1.8**
+- No PSRAM
+- Select ESP32Wrover Module in IDE
+- Select as CAMERA_MODEL_M5STACK_ESP32CAM in board_config.h
+- Use project ESP32_WEBSERVER_CAM_DRAM_00
 
-$BCPROGSIZE,0,14624,Byte*D
+**ESP32 S3 Cam**
+- Select ESP32S3 Dev Module in IDE
+- Select as camera CAMERA_MODEL_ESP32S3_EYE in board_config.h
+- You can use example project ESP32_WEBSERVER_CAM_PSRAM_00
 
-$BCTEMP,8,23.00000,C*45
+**ESP32 Freenove Cam OV2640**
+- Select ESP32 Wrover Kit (all versions) in IDE
+- Select as CAMERA_MODEL_WROVER_KIT in board_config.h
+- You can use example project ESP32_WEBSERVER_CAM_PSRAM_00
 
-$BCHUMIDITY,8,36.00000,RH*D
-
-$BCANALOGPLAIN,0,24,140,124,72,73,0*78
-
-$BCANALOG,0,0.11730,V,0.50831,V,0.56696,V,0.35191,V,0.32258,V,0.00000,V*17
-
-$BCTEMP,2,37.87500,C*40
+**ESP32/ESP8266 Resources**
+https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+https://dl.espressif.com/dl/package_esp32_index.json
+http://arduino.esp8266.com/stable/package_esp8266com_index.json

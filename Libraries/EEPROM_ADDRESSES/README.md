@@ -1,0 +1,1 @@
+Defines for DEVICE_ID_WRITER and DEVICE_ID_READER

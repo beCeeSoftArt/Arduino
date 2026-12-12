@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding ="utf-8" ?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" >
+  <PropertyGroup Label="Globals" >
+    <MSBuildAllProjects>$(MSBuildAllProjects);$(MSBuildThisFileFullPath)</MSBuildAllProjects>
+    <HasSharedItems>true</HasSharedItems>
+    <ItemsProjectGuid>{cfe20ec8-527b-4c0f-9af6-c480361f017f}</ItemsProjectGuid>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories);$(MSBuildThisFileDirectory)</AdditionalIncludeDirectories>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ProjectCapability Include="SourceItemsFromImports" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\BluetoothSerial.cpp" />
+<ClCompile Include="$(MSBuildThisFileDirectory)src\BTAddress.cpp" />
+<ClCompile Include="$(MSBuildThisFileDirectory)src\BTAdvertisedDeviceSet.cpp" />
+<ClCompile Include="$(MSBuildThisFileDirectory)src\BTScanResultsSet.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="$(MSBuildThisFileDirectory)src\BluetoothSerial.h" />
+<ClInclude Include="$(MSBuildThisFileDirectory)src\BTAddress.h" />
+<ClInclude Include="$(MSBuildThisFileDirectory)src\BTAdvertisedDevice.h" />
+<ClInclude Include="$(MSBuildThisFileDirectory)src\BTScan.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="$(MSBuildThisFileDirectory)keywords.txt" />
+<Text Include="$(MSBuildThisFileDirectory)library.properties" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)README.md" />
+  </ItemGroup>
+</Project>
